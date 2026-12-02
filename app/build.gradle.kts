@@ -52,4 +52,7 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     implementation("androidx.core:core-splashscreen:1.2.0")
     implementation("de.hdodenhof:circleimageview:3.1.0")
+    implementation("com.github.bumptech.glide:glide:5.0.5")
+    implementation("com.squareup.retrofit2:retrofit:3.0.0")
+    implementation("com.squareup.retrofit2:converter-gson:3.0.0")
 }

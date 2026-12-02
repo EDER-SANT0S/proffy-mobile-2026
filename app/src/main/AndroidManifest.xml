@@ -2,6 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -10,9 +11,10 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Proffy">
+        android:theme="@style/Theme.Proffy"
+        android:usesCleartextTraffic="true">
         <activity
-            android:name=".ui.teacherList.TeacherListActivity"
+            android:name=".ui.login.LoginActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -30,7 +32,7 @@
             android:name=".ui.register.RegisterStepOneActivity"
             android:exported="false" />
         <activity
-            android:name=".ui.login.LoginActivity"
+            android:name=".ui.teacherList.TeacherListActivity"
             android:exported="false" />
         <activity
             android:name=".ui.SplashScreenActivity"
@@ -43,4 +45,4 @@
         </activity>
     </application>
 
-</manifest>
+</manifest>

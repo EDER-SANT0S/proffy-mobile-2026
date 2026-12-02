@@ -71,11 +71,11 @@ class ForgotPasswordActivity : AppCompatActivity() {
     }
 
     private fun showEmailError(email: String, validEmail: Boolean) {
-        binding.textInputEditEmail.error = if (email.isNotEmpty() && !validEmail) {
-            getString(R.string.forgot_password_error_invalid_email)
-        } else {
-            null
-        }
+        //binding.textInputEditEmail.error = if (email.isNotEmpty() && !validEmail) {
+            //getString(R.string.)
+        //} else {
+           // null
+        //}
     }
 
     private fun setButtonState(enabled: Boolean, enabledColor: Int, disabledColor: Int) {
@@ -88,9 +88,7 @@ class ForgotPasswordActivity : AppCompatActivity() {
         else
             ContextCompat.getColor(this, R.color.text_complement)
         binding.buttonSend.setTextColor(textColor)
-        binding.buttonSend.setText(
-            if (enabled) R.string.forgot_password_button_send else R.string.forgot_password_button_default
-        )
+        binding.buttonSend.setText("Enviar")
     }
 
     private fun handleSend() {
@@ -99,15 +97,15 @@ class ForgotPasswordActivity : AppCompatActivity() {
         if (ValidationUtils.isValidEmail(email)) {
             sendDoneForgotPassword()
         } else {
-            binding.textInputEditEmail.error = getString(R.string.forgot_password_error_invalid_email)
+            binding.textInputEditEmail.error = "Deve conter pelo menos 3 caracteres."
         }
     }
 
     private fun sendDoneForgotPassword() {
         val intent = Intent(this, FinallyActivity::class.java)
-        intent.putExtra("textViewTitleFinally", getString(R.string.forgot_password_done_title))
-        intent.putExtra("textViewSubtitle", getString(R.string.forgot_password_done_subtitle))
-        intent.putExtra("titleButton", getString(R.string.forgot_password_done_button))
+        intent.putExtra("textViewTitleFinally", "")
+        intent.putExtra("textViewSubtitle", "")
+        intent.putExtra("titleButton","")
 
         startActivity(intent)
         finish()
