@@ -1,8 +1,6 @@
-# Proffy Mobile 2026
+<img width="1080" height="2400" alt="Proffy-Mobile" src="https://github.com/user-attachments/assets/b157f340-d86a-42c0-82af-80aa81619fa2" />
+<img width="1920" height="1080" alt="teste 1" src="https://github.com/user-attachments/assets/08f8dfc8-db48-43d5-86c5-d377a021ed0e" />
+<img width="1920" height="1080" alt="teste 2" src="https://github.com/user-attachments/assets/26e3cd13-c2d8-4d8b-a08b-ff690306f30d" />
+<img width="1920" height="1080" alt="teste 3" src="https://github.com/user-attachments/assets/a8c96ba4-e9b5-49d4-a7ed-b6efe3619477" />
 
-**Nome:** Éder Santos Franco
-**Turma:** Sistemas de Informação – 6º período noturno
 
-## Fluxo "Esqueci minha senha"
-
-Criei a `ForgotPasswordActivity` seguindo o mesmo jeito das telas de cadastro: um `TextWatcher` no campo de e-mail que, a cada letra digitada, confere se o e-mail é válido e liga ou desliga o botão (cinza com "Entrar" quando está inválido, verde com "Enviar" quando está válido). Se o e-mail estiver preenchido mas errado, aparece a mensagem de erro no campo, e ela some quando o e-mail fica certo. A regra de validação ficou em um utilitário só (`ValidationUtils`), para não repetir código. Quando o usuário toca em "Enviar" com um e-mail válido, a tela abre a `FinallyActivity` por `Intent`, mandando o título, o texto e o nome do botão por extras. Lá, o botão "Voltar ao login" leva de volta para o login e limpa a pilha de telas.
